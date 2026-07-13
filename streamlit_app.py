@@ -1296,7 +1296,7 @@ def page_predict(pm):
                 mode="gauge+number", value=prob*100,
                 number={"suffix":"%","font":{"size":32,"family":"Inter","color":c["text"]}},
                 gauge={
-                    "axis":{"range":[0,100],"tickwidth":0,"tickcolor":"transparent",
+                    "axis":{"range":[0,100],"tickwidth":0,"tickcolor":"rgba(0,0,0,0)",
                             "tickfont":{"size":9,"color":c["text3"]}},
                     "bar":{"color":bar_color,"thickness":0.22},
                     "bgcolor":c["card2"], "borderwidth":0,
